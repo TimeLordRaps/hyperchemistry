@@ -25,7 +25,9 @@ revised, or rejected against separately justified source operations.
 
 [`finite_composition.py`](finite_composition.py) is an executable witness. It checks port domains,
 joint satisfiability, exposed assignments, and the distinction between zero
-solutions and an unfinished enumeration. Run the demonstration and checks with:
+solutions and an unfinished enumeration. Its optional `compose_with_witnesses`
+retains full finite assignments that projection would hide; these are neither
+native Hypermath paths nor Hyperlogic proofs. Run the demonstration and checks with:
 
 ```text
 python -m examples.negation_networks

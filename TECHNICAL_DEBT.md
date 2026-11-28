@@ -9,3 +9,12 @@
 Local check on 2026-09-27: thirteen `unittest` cases pass under the current Python
 environment after an initial absent-module RED and a corrected port-name error.
 No package build, alternate platform, or hyperphysics integration check has run.
+
+## Cross-field continuation — 2026-09-28 UTC
+
+| ID | Status | Location and evidence | Consequence | Revisit gate |
+|---|---|---|---|---|
+| HC-004 | ADDRESSED in the finite model; native bridge OPEN | `compose_with_witnesses` retains canonical compatible full assignments alongside the projected result. A 256-case two-node independent oracle and finite branch test passed; bounds raise rather than return partial evidence. | Hidden finite middle choices are recoverable from the optional ledger, but no Hypermath DerivationPath/trace-level or Hyperlogic proof follows. | Require a source-bound typed path map and logical consequence rule, including negative controls from `hyperstratum/docs/HYPEREMERGENCE_CROSSFIELDS.md`. |
+
+HC-001 through HC-003 remain OPEN. No field-ground or physical interpretation
+is inferred from the new ledger.
