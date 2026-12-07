@@ -60,6 +60,16 @@ enumerates candidates up to an explicit bound; exceeding it raises
 `EnumerationLimit`, not a false `UNSAT` (unsatisfiable) or a scientific
 `UNKNOWN` verdict.
 
+`compose_with_witnesses` is an optional loss-aware companion to `compose`.
+It returns the same projected result plus every compatible **full port
+assignment**, in canonical endpoint order, up to an explicit
+`max_witnesses` limit. Hitting that limit raises `EnumerationLimit` instead
+of returning an incomplete ledger. A visible row can therefore be traced to
+multiple distinct hidden assignments. The ledger preserves those finite
+assignments; it does not supply causal order, physical time, a Hypermath
+`DerivationPath` or trace level, or a Hyperlogic derivation. A caller making
+such a claim must bind additional source data and prove its own map.
+
 **[FRAME, proved within this model]** Composition is invariant under permuting
 the order in which component predicates and wire equalities are conjoined:
 logical conjunction is associative and commutative. This does **not** permit hiding an
