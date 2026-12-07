@@ -48,3 +48,5 @@ the order of two projections can be compared exactly: over all relations on `B x
 two where the order is observable are the identity and the negation this contract
 already uses (see "Order of projections" in the contract). It models the shape of an
 exchange of limits, not limits themselves.
+
+[![Sponsor TimeLordRaps](https://img.shields.io/badge/Sponsor-TimeLordRaps-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/TimeLordRaps)
